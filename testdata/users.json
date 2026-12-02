@@ -1,0 +1,32 @@
+{
+  "valid": { "username": "standard_user", "password": "secret_sauce" },
+  "locked": { "username": "locked_out_user", "password": "secret_sauce" },
+  "locked_error": "Sorry, this user has been locked out.",
+  "invalid_logins": [
+    {
+      "id": "wrong_password",
+      "username": "standard_user",
+      "password": "not_the_password",
+      "error": "Username and password do not match"
+    },
+    {
+      "id": "unknown_user",
+      "username": "ghost_user",
+      "password": "secret_sauce",
+      "error": "Username and password do not match"
+    },
+    {
+      "id": "empty_username",
+      "username": "",
+      "password": "secret_sauce",
+      "error": "Username is required"
+    },
+    {
+      "id": "empty_password",
+      "username": "standard_user",
+      "password": "",
+      "error": "Password is required"
+    }
+  ],
+  "checkout_details": { "first": "Dilmi", "last": "Senevirathna", "postal": "44000" }
+}
